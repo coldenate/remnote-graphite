@@ -1,0 +1,14 @@
+{
+  "id": "coldenate-graphite",
+  "name": "Graphite",
+  "version": { "major": 1, "minor": 0, "patch": 0 },
+  "manifestVersion": 1,
+  "author": "coldenate",
+  "description": "Graphite panels, raised silver controls and recessed fields for notes, reading and flashcard practice. Light and Dark offer two depths of charcoal.",
+  "theme": ["light", "dark"],
+  "enableOnMobile": true,
+  "requiredScopes": [],
+  "requestNative": false,
+  "unlisted": false,
+  "repoUrl": "https://github.com/coldenate/remnote-graphite"
+}
